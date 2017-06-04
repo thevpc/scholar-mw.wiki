@@ -70,7 +70,7 @@
 | `var list=list1 + list2`	|  Update list1 by  list1(i)=list1(i)+list2(i) e=for each i, must be of the same size|
 | `var M=list1 ** list2`	|  Create the scalar product matrix M as `Mij=<list1(i),list2(j)>`|
 
-## Expression lists
+## Plots
 | Command        | Description           |
 | ------------- |:-------------| 
 | `Plot.plot(g)` | Plot g, g could be an expression, an expression list, and array or a matrix| 
