@@ -48,7 +48,7 @@
 | `Y` 	|  unit function f(x,y)=y|
 | `Z` 	|  unit functions f(x,y,z)=z|
 | `val e=î+X`	|  Define an expression function f(x)=î+x|
-| `val p=param(""p"")`	|  Define an expression parameter named p |
+| `val p=param("p")`	|  Define an expression parameter named p |
 | `val f=2*p*X*sin(X)*sin(Y) * domain(0 -> 2*PI,0 -> 2*PI)`	|  Define f(x)=2 p x sin(x) sin(x) function over domain [0 -> 2*PI[ x [0 -> 2*PI[ and zero elswhere|
 | `var g=f(p->3)`	|  Instantiate expression with the right p value ; evaluates to f(x)=2*3 x sin(x) sin(x) function over domain [0 -> 2*PI[ x [0 -> 2*PI[|
 | `f(p->3) !!`	|  Simplifies expression ; evaluates to f(x)=6 x sin(x) sin(x) function over domain [0 -> 2*PI[ x [0 -> 2*PI[|
