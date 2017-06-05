@@ -8,12 +8,10 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-     <!--REPLACE THESE WITH YOUR IDs -->
+     <!--REPLACE THESE WITH YOUR ID AND VERSION -->
     <groupId>your-group-id</groupId>
     <artifactId>your-artifact-id</artifactId>
-
-    <version>1.7</version>
-    <url>http://scala-lang.org</url>
+    <version>your-version</version>
     <properties>
         <!--REPLACE THIS WITH THE RIGHTFUL VERSION -->
         <scholar-version>3.0.60</scholar-version>
@@ -107,7 +105,7 @@ import net.vpc.scholar.math._
 import net.vpc.scholar.math.Maths._
 import net.vpc.scholar.math.MathScala._
 
-object MyProgram extends App {
+object MyProgram {
    def main(args: Array[String]) {
       // YOUR CODE GOES HERE
    }
