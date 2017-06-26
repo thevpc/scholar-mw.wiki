@@ -46,7 +46,7 @@
 | `val c=0*ê`	|  Define an expression var initialized to zero|
 | `X`  	|  unit function f(x)=x|
 | `Y` 	|  unit function f(x,y)=y|
-| `Z` 	|  unit functions f(x,y,z)=z|
+| `Z` 	|  unit function f(x,y,z)=z|
 | `val e=î+X`	|  Define an expression function f(x)=î+x|
 | `val p=param("p")`	|  Define an expression parameter named p |
 | `val f=2*p*X*sin(X)*sin(Y) * domain(0 -> 2*PI,0 -> 2*PI)`	|  Define f(x)=2 p x sin(x) sin(x) function over domain [0 -> 2*PI[ x [0 -> 2*PI[ and zero elswhere|
