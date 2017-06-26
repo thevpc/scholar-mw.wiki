@@ -52,7 +52,7 @@
 | `val f=2*p*X*sin(X)*sin(Y) * domain(0 -> 2*PI,0 -> 2*PI)`	|  Define f(x)=2 p x sin(x) sin(x) function over domain [0 -> 2*PI[ x [0 -> 2*PI[ and zero elswhere|
 | `var g=f(p->3)`	|  Instantiate expression with the right p value ; evaluates to f(x)=2*3 x sin(x) sin(x) function over domain [0 -> 2*PI[ x [0 -> 2*PI[|
 | `f(p->3) !!`	|  Simplifies expression ; evaluates to f(x)=6 x sin(x) sin(x) function over domain [0 -> 2*PI[ x [0 -> 2*PI[|
-| `f+g`	|  creates a new functions as the sum of f and g (according to the domain of each)|
+| `f+g`	|  creates a new function as the sum of f and g (according to the domain of each)|
 | `f^^2`	|  The square of the f function|
 | `f ** g`	|  the scalar product of f and g aka `<f,g>=integral(f*conj(g)) over intersection-domain`|
 | `var V=vector(f,g)`	|  expression vector where Vx=f and Vy=g|
