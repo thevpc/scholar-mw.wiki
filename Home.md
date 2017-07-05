@@ -10,6 +10,6 @@ Welcome to the scholar-mw wiki!
 #### scholar-mw-puppet (Major MW Simulators - HFSS/CST/ADS - Automation System)
 ### Getting Started
 #### [[Setting Scala Environment Cheat Sheet]]
-#### [[HadruMath (Scala) Cheat sheet]]
+#### [[HadruMaths (Scala) Cheat sheet]]
 #### [[HadruWaves (Scala) Cheat Sheet]]
 
