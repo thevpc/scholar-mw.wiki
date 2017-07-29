@@ -1,7 +1,7 @@
 ## Imports
 | Command | Description |
 | :---- | :---- |
-| `import net.vpc.scholar.tmwlib.Physics._` | Recommanded Imports |
+| `import net.vpc.scholar.hadruwaves.Physics._` | Recommanded Imports |
 
 ## Box Modes
 | Command | Description |
