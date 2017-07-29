@@ -3,9 +3,9 @@
 ## Recommanded Imports
 | Command | Description |
 | :---- | :---- |
-| `import net.vpc.scholar.math._` | Recommanded Imports |
-| `import net.vpc.scholar.math.Maths._` | Recommanded Imports |
-| `import net.vpc.scholar.math.MathScala._` | Recommanded Imports |
+| `import net.vpc.scholar.hadrumaths._` | Recommanded Imports |
+| `import net.vpc.scholar.hadrumaths.Maths._` | Recommanded Imports |
+| `import net.vpc.scholar.hadrumaths.MathScala._` | Recommanded Imports |
 
 ## Variable declarations
 | Command        | Description           |
