@@ -14,7 +14,7 @@
     <version>your-version</version>
     <properties>
         <!--REPLACE THIS WITH THE RIGHTFUL VERSION -->
-        <scholar-version>3.0.60</scholar-version>
+        <scholar-version>3.1.2</scholar-version>
     </properties>
     <repositories>
         <repository>
@@ -33,19 +33,9 @@
     </repositories>
     <dependencies>
         <dependency>
-            <groupId>net.vpc.scholar.scala</groupId>
-            <artifactId>math-scala</artifactId>
-            <version>${scholar-version}</version>
-        </dependency>
-        <dependency>
             <groupId>net.vpc.scholar</groupId>
-            <artifactId>tmwlib</artifactId>
+            <artifactId>hadruwaves-scala</artifactId>
             <version>${scholar-version}</version>
-        </dependency>
-        <dependency>
-            <groupId>org.scala-lang</groupId>
-            <artifactId>scala-library</artifactId>
-            <version>2.12.2</version>
         </dependency>
     </dependencies>
     <pluginRepositories>
@@ -88,9 +78,9 @@
 ```scala
 package mypackage
 
-import net.vpc.scholar.math._
-import net.vpc.scholar.math.Maths._
-import net.vpc.scholar.math.MathScala._
+import net.vpc.scholar.hadruwmaths._
+import net.vpc.scholar.hadruwmaths.Maths._
+import net.vpc.scholar.hadruwmaths.MathScala._
 
 object MyProgram extends App {
       // YOUR CODE GOES HERE
@@ -101,9 +91,9 @@ object MyProgram extends App {
 ```scala
 package mypackage
 
-import net.vpc.scholar.math._
-import net.vpc.scholar.math.Maths._
-import net.vpc.scholar.math.MathScala._
+import net.vpc.scholar.hadruwmaths._
+import net.vpc.scholar.hadruwmaths.Maths._
+import net.vpc.scholar.hadruwmaths.MathScala._
 
 object MyProgram {
    def main(args: Array[String]) {
